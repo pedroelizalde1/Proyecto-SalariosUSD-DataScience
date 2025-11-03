@@ -1,0 +1,17 @@
+# Archivos de sistema y cachés
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Entornos virtuales
+venv/
+.env/
+
+# Archivos grandes (opcional)
+*.csv
+*.xlsx
+*.zip
